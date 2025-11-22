@@ -1,0 +1,11 @@
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.AssemblyInfoInputs.cache
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.AssemblyInfo.cs
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.csproj.CoreCompileInputs.cache
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\bin\Debug\net8.0\ZenFlow.Core.deps.json
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\bin\Debug\net8.0\ZenFlow.Core.dll
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\bin\Debug\net8.0\ZenFlow.Core.pdb
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.dll
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\refint\ZenFlow.Core.dll
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.pdb
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ref\ZenFlow.Core.dll

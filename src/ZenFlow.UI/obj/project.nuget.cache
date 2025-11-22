@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "bfqlxvp4Qmc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KevinFritsch\\Documents\\MBusiness\\ZenFlow\\src\\ZenFlow.UI\\ZenFlow.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KevinFritsch\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\KevinFritsch\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\KevinFritsch\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\KevinFritsch\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
