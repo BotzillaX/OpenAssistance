@@ -24,3 +24,4 @@ C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.UI\obj\Debug\net8.
 C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.UI\obj\Debug\net8.0-windows\ZenFlow.UI.pdb
 C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.UI\obj\Debug\net8.0-windows\ZenFlow.UI.genruntimeconfig.cache
 C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.UI\obj\Debug\net8.0-windows\ref\ZenFlow.UI.dll
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.UI\obj\Debug\net8.0-windows\ZenFlow.UI.sourcelink.json

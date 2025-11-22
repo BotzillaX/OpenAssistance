@@ -128,6 +128,38 @@ public class MainViewModel : INotifyPropertyChanged
             
             var response = await _companion.Copilot.SendChatAsync(msg);
             
+            // Check for Pattern Command
+            if (response.Contains("[PATTERN:"))
+            {
+                try
+                {
+                    var start = response.IndexOf("[PATTERN:") + 9;
+                    var end = response.IndexOf("]", start);
+                    var content = response.Substring(start, end - start);
+                    var parts = content.Split(',');
+                    
+                    if (parts.Length == 4)
+                    {
+                        var p = new BreathingPattern
+                        {
+                            Name = "Custom Flow",
+                            InhaleDuration = double.Parse(parts[0].Trim(), System.Globalization.CultureInfo.InvariantCulture),
+                            HoldAfterInhaleDuration = double.Parse(parts[1].Trim(), System.Globalization.CultureInfo.InvariantCulture),
+                            ExhaleDuration = double.Parse(parts[2].Trim(), System.Globalization.CultureInfo.InvariantCulture),
+                            HoldAfterExhaleDuration = double.Parse(parts[3].Trim(), System.Globalization.CultureInfo.InvariantCulture)
+                        };
+                        
+                        _ticker.Stop();
+                        _ticker.Start(p);
+                        _isRunning = true;
+                        
+                        // Clean response for display
+                        response = response.Substring(0, response.IndexOf("[PATTERN:")).Trim();
+                    }
+                }
+                catch { /* Ignore parsing errors */ }
+            }
+
             // Add Bot Response
             AddToHistory("ZenBot", response);
             CompanionMessage = response;

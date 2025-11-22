@@ -163,7 +163,12 @@ public class CopilotService
 
     public async Task<string> SendChatAsync(string userMessage)
     {
-        return await SendRequestAsync(userMessage, "Du bist ZenBot, ein entspannter, freundlicher Begleiter für Atemübungen. Antworte kurz, weise und motivierend. Maximal 2 Sätze. Nutze Kaomojis wie ( ◕ ᴗ ◕ ).");
+        var systemPrompt = "Du bist ZenBot, ein entspannter, freundlicher Begleiter für Atemübungen. " +
+                           "Antworte kurz, weise und motivierend. Maximal 2 Sätze. Nutze Kaomojis wie ( ◕ ᴗ ◕ ). " +
+                           "WICHTIG: Wenn der Nutzer die Atem-Zeiten ändern will (z.B. 'länger einatmen', '5 sekunden halten'), " +
+                           "dann antworte mit dem neuen Muster am Ende deiner Nachricht im Format: [PATTERN: Inhale,Hold1,Exhale,Hold2]. " +
+                           "Beispiel: 'Verstanden! [PATTERN: 5,2,5,2]'. Standard ist 4,0,4,0.";
+        return await SendRequestAsync(userMessage, systemPrompt);
     }
 
     private async Task<string> SendRequestAsync(string prompt, string systemPrompt)

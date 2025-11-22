@@ -9,3 +9,4 @@ C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net
 C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\refint\ZenFlow.Core.dll
 C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.pdb
 C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ref\ZenFlow.Core.dll
+C:\Users\KevinFritsch\Documents\MBusiness\ZenFlow\src\ZenFlow.Core\obj\Debug\net8.0\ZenFlow.Core.sourcelink.json
